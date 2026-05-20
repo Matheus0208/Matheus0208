@@ -32,7 +32,7 @@ Apaixonado por tecnologia e análise de dados, atualmente cursando Engenharia da
 | Projeto | Descrição | Tecnologia |
 |---|---|---|
 | [📺 Análise Netflix](https://github.com/Matheus0208/projeto-analise-netflix) | Análise exploratória do catálogo da Netflix | Python · Pandas · Jupyter |
-| [🗄️ Banco de Dados SQL](https://github.com/Matheus0208/implementando-bd-sql) | Modelagem e implementação de BD relacional | SQL |
+| [🗄️ Banco de Dados SQL](https://github.com/Matheus0208/projeto-bd-vendas.git) | Modelagem e implementação de BD relacional | SQL |
 
 ---
 
